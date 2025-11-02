@@ -61797,8 +61797,8 @@ oa(){var s=0,r=A.W(t.z),q,p,o,n,m,l
 var $async$oa=A.X(function(a,b){if(a===1)return A.T(b,r)
 while(true)switch(s){case 0:try{o=document
 n=o.createElement("a")
-n.href="https://github.com/MadhuriMalgaya/chitchat/releases/download/1.0/chitchat.apk"
-n.download="chitchat.apk"
+n.href="https://github.com/MadhuriMalgaya/fooddelivery/releases/download/1.0/fooddelivery.apk"
+n.download="fooddelivery.apk"
 q=n
 m=o.body
 m.children.toString
