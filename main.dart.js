@@ -61882,7 +61882,7 @@ p=A.ai(a).ax
 o=p.A
 p=o==null?p.k3:o
 o=t.E
-r=A.adb(A.c([A.ae3(q,A.bX("About Project",A.bi(l,l,p,l,l,l,l,l,l,l,l,$.a_().bx(15),l,l,l,l,l,!0,l,l,l,l,l,l,l,l)),new A.a3_())],o),new A.df(new A.bd(k,k,k,k),s,l),r)
+r=A.adb(A.c([A.ae3(q,A.bX("Download",A.bi(l,l,p,l,l,l,l,l,l,l,l,$.a_().bx(15),l,l,l,l,l,!0,l,l,l,l,l,l,l,l)),new A.a3_())],o),new A.df(new A.bd(k,k,k,k),s,l),r)
 s=$.a_()
 s=40*Math.min(s.gaT(),s.gao())
 k=A.bL(l,40*$.a_().gao(),l)
